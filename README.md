@@ -1,88 +1,147 @@
-💗 My AI Partner — মিষ্টি
+💗 AI Partner — মিষ্টি (Mishti)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI-Gemini-8E75FF?style=for-the-badge&logo=google" />
-  <img src="https://img.shields.io/badge/Language-Bengali-006A4E?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Interface-HTML%20%26%20CSS-E34F26?style=for-the-badge&logo=html5" />
-  <img src="https://img.shields.io/badge/Status-Experimental-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PROJECT-AI%20PARTNER-ff4d8d?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/POWERED%20BY-GOOGLE%20GEMINI-8E75FF?style=for-the-badge&logo=google" />
+  <img src="https://img.shields.io/badge/LANGUAGE-BANGLA-006A4E?style=for-the-badge" />
+</p><h3 align="center">A Beautiful Bengali AI Conversation Experience</h3><p align="center">
+  Meet Mishti — a Bengali-speaking AI companion powered by Google Gemini.
+  <br />
+  Simple, interactive, voice-enabled and designed for a delightful chat experience.
 </p><p align="center">
-  **A cute Bengali AI chat experience powered by Google Gemini.**A simple web-based AI companion that can chat in Bengali and respond with voice.
-
+  <a href="#-features">Features</a> •
+  <a href="#-technology-stack">Tech Stack</a> •
+  <a href="#-installation">Installation</a> •
+  <a href="#-developer">Developer</a>
 </p>---
 
-✨ About The Project
+🌸 Project Overview
 
-My AI Partner is a lightweight Bengali AI chat application designed to provide an interactive conversational experience.
+AI Partner — মিষ্টি is a lightweight, browser-based Bengali AI chat application built with HTML, CSS and JavaScript.
 
-Meet মিষ্টি (Mishti) — an AI character powered by Google's Gemini API.
+Powered by Google's Gemini API, the application generates conversational responses in Bengali and can read those responses aloud using the browser's built-in Speech Synthesis API.
 
-The application combines a simple, colorful interface with AI-generated Bengali responses and browser-based speech synthesis.
+The project focuses on simplicity, accessibility and an enjoyable conversational interface.
 
-🚀 Features
+✨ Features
 
-- 💬 AI-Powered Chat — Generate responses using Google Gemini.
-- 🇧🇩 Bengali Conversation — Communicate in Bengali.
-- 🎙️ Voice Responses — Read AI responses aloud using browser Text-to-Speech.
-- 💗 Cute Interface — Pink gradient background and rounded chat interface.
-- ⚡ Lightweight — Simple HTML, CSS and JavaScript.
-- 📱 Responsive Viewport — Includes mobile viewport configuration.
+Feature| Description
+🤖 AI Conversation| Gemini-powered AI responses
+🇧🇩 Bengali Support| Bengali conversational experience
+🔊 Voice Output| Text-to-Speech response playback
+💬 Live Chat| Interactive message interface
+🎨 Custom UI| Pink gradient and minimal card design
+⚡ Lightweight| Simple frontend architecture
+🌐 Browser Based| Runs through a compatible web browser
 
-🛠️ Technologies Used
+🖥️ Technology Stack
 
-Technology| Purpose
-HTML5| Application structure
-CSS3| UI design and styling
-JavaScript| Chat functionality
-Google Gemini API| AI-generated responses
-Web Speech API| Voice output
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>- HTML5 — Application structure
+- CSS3 — Styling and visual design
+- JavaScript — Application logic
+- Google Gemini API — AI response generation
+- Web Speech API — Bengali voice output
 
-📂 Project Structure
+📸 Application Design
+
+The current interface includes:
+
+- A pink gradient background
+- A centered white chat container
+- A dedicated conversation display
+- Bengali text input
+- Interactive send button
+- Automatic AI voice playback
+
+📁 Project Structure
 
 AI-main/
 │
-└── index.html
+├── index.html
+│
+└── README.md
 
-⚙️ Configuration
+⚙️ Installation & Setup
 
-The application references a Gemini API key through this environment variable:
+1. Clone the Repository
 
-VITE_GEMINI_API_KEY=YOUR_GEMINI_API_KEY
+git clone https://github.com/YOUR_USERNAME/AI-main.git
 
-Important: The current project uses "import.meta.env", which requires a compatible build setup such as Vite. The uploaded project does not currently include that setup.
+2. Open Project Directory
 
-Never expose a private Gemini API key in publicly accessible frontend code. For a public deployment, use a secure backend to handle API requests.
+cd AI-main
 
-🎨 Interface Preview
+3. Configure Gemini API
 
-The application features:
+Create a Google Gemini API key through Google AI Studio.
 
-- Pink gradient background
-- White rounded chat card
-- Bengali chat input
-- Interactive message display
-- Voice-enabled AI responses
+The current source references:
 
-🔮 Future Improvements
+import.meta.env.VITE_GEMINI_API_KEY
 
-- [ ] Modern chat interface
-- [ ] Chat history storage
-- [ ] Loading animations
-- [ ] Improved mobile experience
-- [ ] Secure backend API integration
+Important: The current repository contains only a standalone HTML file and does not include a Vite configuration. Therefore, this environment variable will not work automatically in the current setup.
+
+For a proper deployment, configure a backend API endpoint to securely handle Gemini requests. Never publish your private API key in frontend JavaScript or commit it to GitHub.
+
+4. Run the Application
+
+After configuring the required API integration, serve the application through a local web server and open it in your browser.
+
+🔐 Security Notice
+
+Security is important.
+
+- Never commit API keys or private credentials.
+- Keep Gemini API credentials on the server.
+- Use a backend endpoint for AI requests.
+- Validate and safely render user-generated messages.
+- Configure API usage restrictions where available.
+
+🗺️ Future Roadmap
+
+The following improvements are planned:
+
+- [ ] Premium redesigned chat interface
+- [ ] Dark and light themes
+- [ ] Persistent chat history
+- [ ] AI typing animation
 - [ ] Voice input support
+- [ ] Improved Bengali voice experience
 - [ ] Multiple AI personalities
-- [ ] Dark mode
+- [ ] Secure backend integration
+- [ ] Better mobile responsiveness
+- [ ] Error handling and loading states
+
+🌐 Deployment
+
+The project can be adapted for deployment on platforms such as:
+
+- "Vercel" (https://vercel.com/)
+- "Netlify" (https://www.netlify.com/)
+- "GitHub Pages" (https://pages.github.com/)
+
+A secure backend is required for production API integration.
 
 👨‍💻 Developer
 
-Mubarak (EpicXp73)
-
-Passionate about AI, web development, Discord bots and creative digital projects.
-
 <p align="center">
-  Made with 💗 by <b>Mubarak</b>
+  <img src="https://github.com/EpicXp73.png" width="110" style="border-radius:50%;" />
+</p><h3 align="center">Mubarak</h3><p align="center">
+  <b>Developer • AI Enthusiast • Creative Builder</b>
+</p><p align="center">
+  GitHub: <a href="https://github.com/EpicXp73">@EpicXp73</a>
 </p>---
 
+⭐ Support The Project
+
+If you find this project interesting, consider giving it a ⭐ on GitHub.
+
+Your support helps encourage more creative development!
+
 <p align="center">
-  ⭐ If you like this project, consider giving it a star!
+  <b>Designed & Developed with 💗 by Mubarak</b>
+  <br />
+  <sub>AI Partner — Making Bengali AI Conversations More Interactive.</sub>
 </p>
